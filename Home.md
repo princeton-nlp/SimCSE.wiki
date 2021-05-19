@@ -43,5 +43,3 @@ results = model.search("He plays guitar.")
 We also support [faiss](https://github.com/facebookresearch/faiss), an efficient similarity search library. Just install the package following [instructions](https://github.com/facebookresearch/faiss/blob/master/INSTALL.md) here and `simcse` will automatically use `faiss` for efficient search.
 
 **WARNING**: We have found that `faiss` did not well support Nvidia AMPERE GPUs (3090 and A100). In that case, you should change to other GPUs or install the CPU version of `faiss` package.
-
-We also provide an easy-to-build [demo website](./demo) to show how SimCSE can be used in sentence retrieval.
