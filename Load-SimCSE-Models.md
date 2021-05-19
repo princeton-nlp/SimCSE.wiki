@@ -1,4 +1,4 @@
-To import our pre-trained SimCSE models, it just takes two lines of code:
+Importing our pre-trained SimCSE models just takes two lines of code:
 ```python
 from simcse import SimCSE
 model = SimCSE("princeton-nlp/sup-simcse-bert-base-uncased")
