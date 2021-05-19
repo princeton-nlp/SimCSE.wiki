@@ -1,5 +1,3 @@
-## Installation
-
 You can install the package by either using PyPI
 ```bash
 pip install simcse
